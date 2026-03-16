@@ -1,0 +1,10 @@
+image: debian:trixie
+
+build-cookie-template:
+  stage: build
+  before_script:
+    - apt-get update -y
+    - apt-get upgrade -y
+  script:
+    - cmake ./ -DCMAKE_BUILD_TYPE=Release -B build
+    - cmake --build build
