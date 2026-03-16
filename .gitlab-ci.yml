@@ -5,7 +5,7 @@ build-cookie-template:
   before_script:
     - apt-get update -y
     - apt-get upgrade -y
-    - apt-get install cmake make g++ gcc -y
+    - apt-get install cmake make g++ gcc git -y
   script:
     - cmake ./ -DCMAKE_BUILD_TYPE=Release -B build
     - cmake --build build
