@@ -2,14 +2,14 @@
 
 #include <iostream>
 
-std::string callback(std::string str) {
+std::string callback(std::string str, sockaddr_in) {
     std::cout << "New message from client : " << str << std::endl;
     return str;
 }
 
 std::atomic_bool run = true;
 
-std::string stop(std::string str) {
+std::string stop(std::string str, sockaddr_in) {
     run = false;
     return str;
 }
